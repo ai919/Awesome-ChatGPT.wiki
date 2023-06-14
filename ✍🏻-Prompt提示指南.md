@@ -1132,7 +1132,7 @@ Ada | SQL | Scala Native | Erlang
 
 > 你是一个 python 初级程序员，编写一个用来抽奖的代码，写好之后执行它。
 
-![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/ba2f481c-1e73-473d-9cd9-4cb6540f66c1 =200x300)
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/ba2f481c-1e73-473d-9cd9-4cb6540f66c1)
 
 <strong>代码注释和重构：</strong>
 
