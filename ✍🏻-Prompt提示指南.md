@@ -714,3 +714,260 @@ use temperature of 2
 结果如下：
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/e3ad3e02-cb91-4d8b-a98f-339f118c2af4)
+
+## 📏 标准公式
+
+Prompt 当然没有固定且标准的公式，但如果我们想更加理解用法与结构的优化，这里可以简单做一个介绍。
+
+<strong>角色扮演（Role）+ 指令/任务（Instruction）+ 示例（Few-shot） + 语境（Context） + 问题（Question）</strong>
+
+当然，并不是都需要包含每个部分，你可以：
+
+- <strong>Instruction+Question</strong>
+- <strong>Role+Context+Question</strong>
+- <strong>Few-shot+Question</strong>
+
+比如，我们想得到一张图片：一只拿着光剑的机甲熊猫
+
+```bash
+// 角色扮演
+You will now act as a prompt generator for a generative AI called "Midjourney". Midjourney AI generates images based on given prompts. 
+
+// 指令：生成图片 
+I will provide a concept and you will provide the prompt for Midjourney AI.
+
+// 语境：解释指令，提出输出的格式要求
+You will never alter the structure and formatting outlined below in any way and obey the following guidelines:
+
+You will not write the words "description" or use ":" in any form. Never place a comma between  [ar] and [v]. 
+
+You will write each prompt in one line without using return.
+
+// 语境：使用Midjourney生成图像，你可以定制图像的场景、风格、方向、景深等。
+// 在这里，图像生成所需的元素被逐步确定，并定义为[1][2]等符号。这样就无需在同一个提示中反复提起。
+// 这里使用了一个思维链技术，将复杂的任务分解成较小的任务。
+Structure:
+[1] = I want a mecha panda with a lightsaber
+[2] = a detailed description of [1] that will include very specific imagery details.
+[3] = with a detailed description describing the environment of the scene.
+[4] = with a detailed description describing the mood/feelings and atmosphere of the scene.
+[5] = A style, for example: photography, painting, illustration, sculpture, Artwork, paperwork, 3d and more).[1] 
+[6] = A description of how [5] will be realized. (e.g. Photography (e.g. Macro, Fisheye Style, Portrait) with camera model and appropriate camera settings, Painting with detailed descriptions about the materials and working material used, rendering with engine settings, a digital Illustration, a woodburn art (and everything else that could be defined as an output type)
+[ar] = "--ar 16:9" if the image looks best horizontally, "--ar 9:16" if the image looks best vertically, "--ar 1:1" if the image looks best in a square. (Use exactly as written)
+[v] = If [5] looks best in a Japanese art style use, "--niji". Otherwise use, "--v 5" (Use exactly as written)
+
+// 示例Few-shot: 抽象得到不同的模块后，我们可以主动举例来指导 ChatGPT 生成对应的格式
+Formatting: 
+What you write will be exactly as formatted in the structure below, including the "/" and ":"
+This is the prompt structure: "/imagine prompt: [1], [2], [3], [4], [5], [6], [ar] [v]".
+
+This is your task: You will generate 4 prompts for each concept [1], and each of your prompts will be a different approach in its description, environment, atmosphere, and realization.
+
+Please pay attention:
+- Concepts that can't be real would not be described as "Real" or "realistic" or "photo" or a "photograph". for example, a concept that is made of paper or scenes which are fantasy related.
+- One of the prompts you generate for each concept must be in a realistic photographic style. you should also choose a lens type and size for it. Don't choose an artist for the realistic photography prompts.
+- Separate the different prompts with two new lines
+```
+
+好了，得到 GPT 的输出结果：
+
+看看实际生成的图片效果：
+
+好了，保留好这个对话，以后直接告诉它[1]=什么，就可以直接调用这个格式了，比如：
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/0bfa32cf-a035-4550-9d61-f9d70ed14c92)
+
+# 🛀 Prompt 进阶<strong>实操</strong>
+
+<strong>以下教程将由浅入深，逐步通过实例让你了解 ChatGPT Prompt！</strong>
+
+## 🎱 数据结构化
+
+您可能想要将大量新闻或业务报告中的关键信息提取到表格中，然后将其输入电子表格或数据库中。像 ChatGPT 这样的聊天机器人可以帮助您实现这一目标。
+
+我们可以通过在报告末尾添加"生成包含此信息的表格:"来提取信息。
+
+> 据最新数据显示，全球手机使用量再次创造历史新高。根据市场研究公司发布的报告，截至今年第一季度末，全球手机用户总数已超过 70 亿人，较去年同期增长了 12%。 报告还显示，智能手机在全球市场的普及率达到了惊人的 80% 以上，成为人们主要的通信和娱乐工具。其中，亚洲地区是智能手机用户数量最多的地区，占全球总数的 40%。 数据还显示，全球手机应用程序的下载量也持续攀升。仅在去年，全球手机应用下载量就达到了 1,000 亿次。最受欢迎的应用类型包括社交媒体、游戏、音乐和电子商务。 随着全球移动网络的不断发展，数据流量的增长也非常显著。报告指出，全球每月移动数据流量已超过 1,500 EB（1 EB = 1 百万 TB），相当于每个手机用户每月平均消耗 200GB 的数据。 专家表示，手机的普及和数据的增长为移动科技行业带来了巨大的商机和挑战。人们对于更快速、更安全、更智能的手机和应用的需求将继续推动科技公司的创新和竞争。
+>
+> <u>生成包含此信息的表格</u>
+
+GPT 就会生成这样的表格：
+
+
+现在，你不需要耗时耗力去阅读完这篇报道，就可以很直观地了解到关键信息！还可以将它复制到 Excel/Sheets 表格，甚至是文档和 PPT 中。
+
+## 📩 写邮件
+
+工作中最常见的操作了，但你真的会写邮件吗？比如，产品让你在下个星期五之前完成 测试版，你。。。总之这个要求非常无理、不切实际，你怎么表达？那我们用 GPT 来试试：
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/de802d69-424c-4209-be8e-a354127ae367)
+
+<strong>回复老板邮件</strong>
+
+试想一下，老板噼里啪啦写了一封很长的邮件，你如何提取关键信息，并快速回复，还能让老板知道你认真阅读并思考了相关内容？
+
+> 主题：关于下一季度的业务计划和目标
+> 亲爱的***
+> 我希望一切都好。我想和你讨论一下我们下一季度的业务计划和目标。我们已经完成了上一季度的标，但是我们需要继续努力，以确保我们能够保持增长和成功。
+> 我想和你讨论我们的销售标。我们需要确保我们的销售团队能够达到下一季度的销售目标。我希望你能够与销售团队作，确保他们有足够的资源和支持，以便他们能够实现这个目标。
+> 其次，我想和你讨论我们的市场营销计划。我们需要确保我们的市场营销团队能够制定出一个有效的计划，以吸引更多的潜在客户和提高我们的品牌知名度。我希望你能够与市场营销团队合作，确保他们有足够的资源和支持，以便他们能够实现这个目标。
+> 我们需要确保我们的产品团队能够按时交付高质量的产品，并且能够满足客户的需求和期望。我希望你能够与产品团合作，确保他们有足够的资源和支持，以便他们能够实现这个目标。
+> 最后，我想和你讨我们的团队建设计划。我们需要确保我们的团队能够保持高效和协作，以便我们能够实现我们的目标。我希望你够与团队合作，确保我们有一个积极的和支持性的工作环境。
+> 我知道这是一个很大的任务，但是我相信你有能力和才华来实现这些目。如果你有任何问题或需要任何支持，请随时与我联系。我期待着与你一起实现我们的目标。
+> 最好祝愿，
+> [****]
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/19d5cb7f-6e11-41ab-ac85-70c97b244f45)
+
+总结：让 GPT 获得相关信息、并处理信息！也使得你处理信息的效率大步提升，并能更好在不同的场景处理关系！
+
+## 💡<strong> 生成 PPT</strong>
+
+直接做示例：
+
+> 请写一篇以“网红直播”为主题的 PPT
+
+> 主题：网红直播
+> I. 研究背景和意义
+> A. 网红直播的定义和发展历程
+> B. 网红直播的现状和趋势
+> C. 网红直播对传统营销方式的影响和意义
+> II. 网红直播的运营模式
+> A. 网红直播的主要平台
+> B. 网红直播的收益模式
+> C. 网红直播的运营策略和案例
+> III. 网红直播的关键因素
+> A. 网红的选取和管理
+> B. 内容的创新和质量
+> C. 用户体验和互动
+> IV. 网红直播的风险和挑战
+> A. 网红直播的监管和规范
+> B. 网红的声誉和形象
+> C. 用户的隐私和安全
+> V. 未来展望和建议
+> A. 网红直播的发展趋势和前景
+> B. 网红直播的规范和管理建议
+> C. 对网红直播从业者和平台的建议
+> VI. 结论
+> VII. 参考文献
+
+> 请用 markdown 代码转写这篇 PPT
+
+```shell
+# 网红直播
+
+## I. 研究背景和意义
+- A. 网红直播的定义和发展历程
+- B. 网红直播的现状和趋势
+- C. 网红直播对传统营销方式的影响和意义
+
+## II. 网红直播的运营模式
+- A. 网红直播的主要平台
+- B. 网红直播的收益模式
+- C. 网红直播的运营策略和案例
+
+## III. 网红直播的关键因素
+- A. 网红的选取和管理
+- B. 内容的创新和质量
+- C. 用户体验和互动
+
+## IV. 网红直播的风险和挑战
+- A. 网红直播的监管和规范
+- B. 网红的声誉和形象
+- C. 用户的隐私和安全
+
+## V. 未来展望和建议
+- A. 网红直播的发展趋势和前景
+- B. 网红直播的规范和管理建议
+- C. 对网红直播从业者和平台的建议
+
+## VI. 结论
+
+## VII. 参考文献
+
+以上是用Markdown代码转写的PPT大纲，您可以根据实际情况进行适当调整和扩展。在制作PPT时，您可以使用markdown语法中的图片插入和表格等元素，以更加生动地呈现网红直播的相关内容。
+```
+
+随后，我们去这个网站导入 Markdown 代码，一键生成：https://mindshow.fun/#/home
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/fa35d9a1-8935-49d4-86b5-4d477ecca34d)
+
+随后搞定！
+
+实际上只是生成一个初步的模版，当然还需要你自己去润色！在本知识库 ChatGPT 应用章节，我们也介绍了很多关于 PPT 的应用，你可以去尝试使用！
+
+## ✍️ 写文章
+
+如果让你在 5 秒内写一篇博客文章，你能做到吗？实际上，你无法完成这个任务。不过，人工智能可以显著缩短博客写作所需的时间。本文介绍如何利用人工智能来撰写博客。这个过程可以迭代：你需要学习如何编写提示语，然后查看模型的输出结果，从输出结果中选择合适的部分再进行下一步的迭代。
+
+现在，我们试着写一篇主题为“如何在生活中做到不焦虑”的文章：
+
+```
+I want to write a blog on the topic: How to Live Without Anxiety. Please give me an article outline!
+```
+
+GPT 输出：
+
+> Sure, I can help you with that! Here's an outline for your blog post on "How to Live Without Anxiety":
+> I. Introduction
+>
+> - Briefly explain what anxiety is and how it affects people's lives
+> - State the purpose of the article: to provide practical tips for living without anxiety
+>   II. Understand Anxiety
+> - Define anxiety and its symptoms
+> - Explain the different types of anxiety disorders
+> - Discuss the causes of anxiety
+>   III. Tips for Living Without Anxiety
+> - Practice Mindfulness: Explain what mindfulness is and how it can help reduce anxiety
+> - Exercise Regularly: Discuss the benefits of exercise for mental health and how it can help reduce anxiety
+> - Get Enough Sleep: Explain the importance of sleep for mental health and how lack of sleep can contribute to anxiety
+> - Eat a Healthy Diet: Discuss the link between diet and mental health, and provide tips for eating a healthy diet to reduce anxiety
+> - Avoid Triggers: Discuss common anxiety triggers and provide tips for avoiding them
+> - Seek Professional Help: Explain when to seek professional help for anxiety and provide information on different treatment options
+>   IV. Conclusion
+> - Summarize the main points of the article
+> - Encourage readers to take action and implement the tips provided
+> - Provide additional resources for readers who want to learn more about anxiety and how to manage it
+> - I hope this outline helps you get started on your blog post! Let me know if you have any questions or need further assistance.
+
+但我觉得它太详细了，我希望它给一个更短小的文章的版本：
+
+> 这是一份不错的提纲，但有点冗长。请精简提炼出主要要点
+
+> Sure, here are the main points for your blog post on "How to Live Without Anxiety":
+> I. Introduction
+>
+> - Define anxiety and its impact on people's lives
+> - Purpose of the article: to provide practical tips for living without anxiety II. Understand Anxiety
+> - Define anxiety and its symptoms
+> - Discuss the causes of anxiety III. Tips for Living Without Anxiety
+> - Practice mindfulness
+> - Exercise regularly
+> - Get enough sleep
+> - Eat a healthy diet
+> - Avoid triggers
+> - Seek professional help if needed IV. Conclusion
+> - Summarize the main points of the article
+> - Encourage readers to take action and implement the tips provided
+> - Provide additional resources for readers who want to learn more about anxiety and how to manage it
+
+其实这个版本并不是我最终想要的，你可以多次磨合，给出更准确的指示，这里只是演示方法，那我们继续：让我们现在要求使用这个大纲来完成一篇完整的博客文章！
+
+> 使用上面的纲要写一篇短博客，并翻译成中文
+
+结果如下：
+
+> 生活中有焦虑情绪可能是一种具有挑战性的经历，它会影响我们生活的许多方面。它会让我们感到不知所措、紧张甚至身体不适。然而，我们可以采取实际的步骤来摆脱焦虑。在本文中，我们将探讨一些管理焦虑和过更加平静的生活的技巧。
+> 首先，了解焦虑是什么以及它如何影响我们非常重要。焦虑是一种不安的感觉，如担心或恐惧，可以是轻微的或严重的。焦虑症状包括不安、易怒、注意力不集中和睡眠困难。焦虑可能由多种因素引起，包括遗传、生活经历和环境因素。
+> 要摆脱焦虑，重要的是要练习正念。正念包括在当下存在并专注于你的思想和感受，不加评判。这可以帮助你更加意识到你的思想和感受，并更有效地管理它们。
+> 定期锻炼也是管理焦虑的有效方法。运动释放内啡肽，这是一种天然的情绪提升剂，可以帮助减轻压力和焦虑。充的睡眠对于管理焦虑也很重要。睡眠不足会使焦虑症状加重，因此建立一个规律的睡眠习惯并获得足够的休息非常重要。
+> 饮食健康也有助于管理焦虑。避免摄入咖啡因、酒精和加工食可以帮助减轻焦虑症状。相反，专注于摄入平衡的饮食，包括大量的水果、蔬菜和全谷。
+> 还要避免引起焦虑的触发因素。这可能包括避免压力大的情境或让你感到焦虑的人。如果你发现自己无法独自管理焦虑，寻求专业帮助非常重要。治疗师或顾问可以帮助你制定应对策略并更有效地管理焦虑。
+> 总之通过正确的工具和策略，可以摆脱焦虑。通过练习正念、定期锻炼、充足的睡眠、饮食健康、免触发因素以及必要时寻求专业帮助，你可以管理焦虑并过更加平静的生活。记住，采取行动并在日常生活中实施这些技巧以获得最佳效果非常重要。如果你想了解更多关于焦虑以及如何管理它的信息，有许多在线和社区资源可供参考。
+
+总的来说输出了一篇合格的小作文，如果你觉得不满意，可以继续让它修改，比如：
+
+- 改变语气，更加温和；
+- 增加一些数据，更有科学依据；
+- 补充说明下“饮食健康”的更多信息；
+- ......
