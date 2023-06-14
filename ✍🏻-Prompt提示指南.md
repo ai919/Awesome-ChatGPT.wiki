@@ -33,8 +33,6 @@ Prompt Engineering（PE）是一种人工智能（AI）技术，它通过设计�
 
 包括但不限于：
 
-<meta charset="utf-8"><div data-page-id="F9TXdILuloFWFQxsdaScfwD0njd" data-docx-has-block-data="true"><div data-type="sheet" class=" old-record-id-Fv2RdUrPpoWPt9xxkavcEBWdnvf"><style><!--br {mso-data-placement:same-cell;}--> td {white-space:nowrap;border:1px solid #dee0e3;font-size:10pt;font-style:normal;font-weight:normal;vertical-align:middle;word-break:normal;word-wrap:normal;}</style><byte-sheet-html-origin data-id="" data-version="4" data-is-embed="true" data-grid-line-hidden="false">
-
 类别 | 描述
 -- | --
 学术论文 | 它可以写各种类型的学术论文，包括科技论文、文学论文、社科论文等。它可以帮助你进行研究、分析、组织思路并编写出符合学术标准的论文。
@@ -61,8 +59,6 @@ SEO优化 | 它可以帮助你优化你的网站、文章或其他内容的SEO�
 医疗文案 | 它可以帮助你编写医疗文案，包括医疗产品说明、疾病预防、健康知识、医疗博客等。它可以帮助你使用专业的术语和语言，使你的文案更易于理解和接受。
 儿童读物 | 它可以帮助你编写儿童读物，包括故事书、绘本、启蒙读物、课外阅读等。它可以使用有趣、生动的语言和图片，吸引孩子们的注意力，并帮助他们学习和成长。
 小说 | 它可以帮助你编写小说，包括各种类型的小说，如言情、悬疑、恐怖、科幻等。它可以帮助你创造有趣、引人入胜的情节和角色，并为你提供专业的写作技巧和建议。
-
-</byte-sheet-html-origin></div></div><span data-lark-record-data="{&quot;isCut&quot;:false,&quot;rootId&quot;:&quot;F9TXdILuloFWFQxsdaScfwD0njd&quot;,&quot;parentId&quot;:&quot;F9TXdILuloFWFQxsdaScfwD0njd&quot;,&quot;blockIds&quot;:[760],&quot;recordIds&quot;:[&quot;Fv2RdUrPpoWPt9xxkavcEBWdnvf&quot;],&quot;recordMap&quot;:{&quot;Fv2RdUrPpoWPt9xxkavcEBWdnvf&quot;:{&quot;id&quot;:&quot;Fv2RdUrPpoWPt9xxkavcEBWdnvf&quot;,&quot;snapshot&quot;:{&quot;type&quot;:&quot;sheet&quot;,&quot;children&quot;:[],&quot;comments&quot;:[],&quot;author&quot;:&quot;7225254839217897500&quot;,&quot;hidden&quot;:false,&quot;locked&quot;:false,&quot;parent_id&quot;:&quot;F9TXdILuloFWFQxsdaScfwD0njd&quot;,&quot;token&quot;:&quot;EvSmsvnRxhTSiptkNooceqklnkc_TlRdu6&quot;}},&quot;F9TXdILuloFWFQxsdaScfwD0njd&quot;:{&quot;id&quot;:&quot;F9TXdILuloFWFQxsdaScfwD0njd&quot;,&quot;snapshot&quot;:{&quot;align&quot;:&quot;&quot;,&quot;author&quot;:&quot;7225254839217897500&quot;,&quot;children&quot;:[&quot;Fv2RdUrPpoWPt9xxkavcEBWdnvf&quot;,&quot;M8BRd40CCoo7gax5F4fcaDv0nYc&quot;],&quot;comments&quot;:null,&quot;doc_info&quot;:{&quot;deleted_editors&quot;:null,&quot;editors&quot;:[&quot;7225254839217897500&quot;],&quot;options&quot;:[&quot;editors&quot;,&quot;create_time&quot;]},&quot;hidden&quot;:false,&quot;locked&quot;:false,&quot;parent_id&quot;:&quot;&quot;,&quot;text&quot;:{&quot;initialAttributedTexts&quot;:{&quot;text&quot;:{&quot;0&quot;:&quot;&quot;},&quot;attribs&quot;:{&quot;0&quot;:&quot;&quot;}},&quot;apool&quot;:{&quot;numToAttrib&quot;:{},&quot;nextNum&quot;:0}},&quot;type&quot;:&quot;page&quot;}}},&quot;payloadMap&quot;:{},&quot;extra&quot;:{&quot;mention_page_title&quot;:{},&quot;external_mention_url&quot;:{}},&quot;isKeepQuoteContainer&quot;:false,&quot;selection&quot;:[{&quot;id&quot;:760,&quot;type&quot;:&quot;block&quot;,&quot;recordId&quot;:&quot;Fv2RdUrPpoWPt9xxkavcEBWdnvf&quot;}],&quot;pasteFlag&quot;:&quot;c0073bff-63b1-4819-932b-7151e671bf61&quot;}" data-lark-record-format="docx/record" class="lark-record-clipboard"></span>
 
 ## Prompt 未来能做什么？
 
