@@ -8,7 +8,7 @@ ChatGPT 是由 OpenAI 训练的一款大型语言模型，能够和你进行任�
 
 ## 官方应用
 
-[https://platform.openai.com/playground](https://platform.openai.com/playground)
+[https://platform.openai.com/playground](https://platform.openai.com/playground width=200)
 
 ## Prompt 是什么
 
