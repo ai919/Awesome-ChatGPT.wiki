@@ -8,7 +8,7 @@ ChatGPT 是由 OpenAI 训练的一款大型语言模型，能够和你进行任�
 
 ## 官方应用
 
-[https://platform.openai.com/playground](https://platform.openai.com/playground width=200)
+[https://platform.openai.com/playground](https://platform.openai.com/playground)
 
 ## Prompt 是什么
 
@@ -1132,7 +1132,7 @@ Ada | SQL | Scala Native | Erlang
 
 > 你是一个 python 初级程序员，编写一个用来抽奖的代码，写好之后执行它。
 
-![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/ba2f481c-1e73-473d-9cd9-4cb6540f66c1 =100)
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/ba2f481c-1e73-473d-9cd9-4cb6540f66c1  width=200)
 
 <strong>代码注释和重构：</strong>
 
