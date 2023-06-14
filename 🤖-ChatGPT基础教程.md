@@ -105,4 +105,4 @@ ChatGPT 是一款人工智能软件，可以像一个知识型机器人一样与
 - 美国实体信用卡购买
 - 国内一些服务商的代购
 - De*ay 虚*信用卡
-- [[用 Apple Store 选购礼品卡订阅 ChatGPT PLUS 的详细指南](https://www.moyunews.com/apple-store-chatgpt-plus/)](
+- [用 Apple Store 选购礼品卡订阅 ChatGPT PLUS 的详细指南](https://www.moyunews.com/apple-store-chatgpt-plus/)
