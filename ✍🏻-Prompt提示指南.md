@@ -712,3 +712,5 @@ use temperature of 2
 > 请扮演一位美术老师，给学生介绍 5 幅文艺复兴时期的代表画作，每幅画作带有图片，图片请使用 [https://source.unsplash.com/960](https://source.unsplash.com/960)×640/?< 关键词 > 并采用<strong>Markdown 格式显示。</strong>
 
 结果如下：
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/e3ad3e02-cb91-4d8b-a98f-339f118c2af4)
