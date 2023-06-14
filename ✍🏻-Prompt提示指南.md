@@ -1127,3 +1127,39 @@ SNOBOL | C++ | Dart | Nim
 RPG | Smalltalk | Elixir | Crystal (LLVM)
 Forth | Tcl | Groovy | Vlang
 Ada | SQL | Scala Native | Erlang
+
+<strong>写代码</strong>
+
+> 你是一个 python 初级程序员，编写一个用来抽奖的代码，写好之后执行它。
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/ba2f481c-1e73-473d-9cd9-4cb6540f66c1)
+
+<strong>代码注释和重构：</strong>
+
+您可以要求 ChatGPT 为您的代码添加注释，并对其进行格式化以便阅读。
+
+<strong>调试代码</strong>
+
+ChatGPT 不仅仅可以检查代码语法错误，还能够排查因为代码执行时而导致的逻辑错误。
+
+<strong>优化脚本</strong>
+
+ChatGPT 可以优化脚本，如果运行时间过长。
+
+<strong>代码转换</strong>
+
+是 ChatGPT 提供的一项非常实用的功能，可以将程序语言从一种转换为另一种语言。这项功能的典型用途是将旧编程语言的代码升级到更现代化的语言。
+
+<strong>重构代码库及处理多个文件</strong>
+
+如果您需要 ChatGPT 评估多个文件，您只需要提供每个文件的文件名，并粘贴相应的代码即可。
+
+<strong>模拟像数据库 服务器</strong>
+
+ChatGPT 不仅仅能够处理代码，还可以模拟像数据库、Web 服务器和电子邮件服务器这样的服务器环境。
+
+<strong>模拟命令行</strong>
+
+Linux 中的 Shell（或 Windows PowerShell）是一种编程语言，因此你可以使用 ChatGPT 与之交互，并模拟命令行，从而构建文件系统的环境
+
+以上技巧不逐一演示，有兴趣的可以自行搜索来看看。
