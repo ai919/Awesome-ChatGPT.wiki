@@ -1108,3 +1108,22 @@ My essay was as follows:
 >    Your essay shows a good command of grammatical structures and sentence formation. There are no major grammatical errors that impede understanding. However, you can further improve grammatical range by using more complex sentence structures, varied tenses, and sentence connectors to express relationships between ideas.
 >
 > Overall, your essay is well-written, and you effectively convey the importance of friendship by providing relevant examples and explanations. To improve your writing, focus on expanding your vocabulary, incorporating more complex sentence structures, and ensuring grammatical accuracy. Keep practicing and reviewing sample essays to further enhance your skills. Good luck with your IELTS preparation!
+
+## 👨🏻‍💻 程序员
+
+所有人都知道GPT能写代码，但在实际应用中，可能并不是所有不懂编程的普通用户都能完成编程任务。但是，对于稍有编程知识的人，或对程序员而言，GPT确实是一个非常好的助手。
+
+您可以使用 ChatGPT 进行调试、代码生成、重构、注释等操作，它支持超过 40 种编程语言的代码。
+
+上古语言 | 早期语言 | 近期语言 | 先锋语言
+-- | -- | -- | --
+BASIC | Perl | Swift | Kotlin
+Assembly | Pascal | TypeScript | Julia
+Fortran | PHP | Rust | Crystal
+Lisp | Prolog | Kotlin/Native | Racket
+COBOL | C | Julia (GPU) | Lua
+Algol | PL/I | Go | Zig
+SNOBOL | C++ | Dart | Nim
+RPG | Smalltalk | Elixir | Crystal (LLVM)
+Forth | Tcl | Groovy | Vlang
+Ada | SQL | Scala Native | Erlang
