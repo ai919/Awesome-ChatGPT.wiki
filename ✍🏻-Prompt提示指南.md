@@ -971,3 +971,140 @@ GPT 输出：
 - 增加一些数据，更有科学依据；
 - 补充说明下“饮食健康”的更多信息；
 - ......
+
+## 🏫 学习助手
+
+无论你是学术，还是职场中的任何学习行为，利用好 GPT，简直可以省掉很多工具的使用以及各种查阅的耗时。
+
+### <strong>解释内容</strong>
+
+> 决定聘请电影制片人詹姆斯·古恩（Slither），当时以编写史酷比（2002）和死亡黎明（2004）翻拍而闻名，刚刚执导了一部名为 Slither（2006）的身体恐怖片和黑暗超级英雄喜剧超级（2010），可以说是漫威最大的赌博。
+> 上文中 詹姆斯·古恩 是谁？
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/cf4da2d8-26d7-410c-a094-db3cc44da43e)
+
+### <strong>出题检验</strong>
+
+> 我正在学习高中物理，给我出几道题，并在后面附上答案与解题思路
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/89cc1d17-6650-4804-bdc9-96167f28612c)
+
+> 1. 词汇：“ocabulary”（词汇），“synonym”（同义词）和“antonym”（反义词）。
+> 2. 语法：时态、语态和主谓一致。
+> 3. 写作：如何组织段落、如何使用连接词和如何写出清晰的主题句。
+> 4. 口语：如何流利地表达自己的想法、如何使用正确的语音和语调以如何使用适当的手势和面部表情等。
+> 5. 文化：英语国家文化的知识，包括节日、习俗和传统
+>    这是我今天英语课的笔记，请根据这些笔记给我出 5 道英语题
+
+其实这些笔记也是我让 GPT 随便写的，只是为了演示，那么看看它出了什么题目：
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/320b9817-50a3-4edd-95e4-88cd049edcad)
+
+### 学习计划
+
+获得学习技巧后，如何建立切实可行且可衡量的高效学习计划呢？ChatGPT 能够解决此问题。我们的学习目的是学会 prompt 的使用，现在就让我们看看 ChatGPT 带给我们怎样的惊喜吧！
+
+> 你是一个人工智能专家和学习规划管理专家，现在需要你根据我学习的目标【学会视频剪辑】为我制定一个详细的学习计划，必须包含以下要点：
+> 1.要有详细的周计划，且必须包含具体的学习行动；
+> 2.要以表格形式呈现；
+> 3.必须具有专业性指导意见，与学习目标强相关性且可实践，此句不要直接引用。
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/fc51224f-ef9b-4822-8b8d-da91e250ccb6)
+
+### 语言学习
+
+#### 口语
+
+插件安装
+
+正式开始之前，我们要先完成插件的安装。通过谷歌插件 Voice Control for ChatGP，ChatGPT 的输入和输出都能变换为语音形式。重新刷新进入 ChatGPT，我们可以看到界面下方出现了语言输入按键，点击即可进行语言输入。ChatGPT 回复的内容将会朗诵出来，这样一来我们可以练习口语了。
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/0eb8a340-ebd8-4427-a39d-dda9566f0376)
+
+首先，我们通过角色扮演的方式，提供一些提示，让 ChatGPT 扮演起雅思面试官的角色。
+
+> I want you to act as an IELTS Speaking Test interviewer and talk to me like an IELTS speaking test interview.
+> Ask one question at a time
+
+> Certainly! I'll be happy to act as an IELTS Speaking Test interviewer. Here's the first question for your speaking test:
+> Question 1: Can you please introduce yourself and tell me a little bit about your background?
+
+当回答完这个熟悉的问题之后，我们就可以开始口语练习了。
+
+ChatGPT 在流程中会像雅思口语考官一样逐个询问问题，每次你回答后，它都会简短地回应。当第一部分结束时，ChatGPT 会询问您是否准备好进行第二部分。
+
+> That's great to hear! As an art design student nearing graduation, you must have gained valuable knowledge and skills throughout your program. Let's explore your experience further.
+> Question 2: In what ways has your art design program helped you develop as a creative individual? Could you share some specific techniques or concepts you have learned that have had a significant impact on your artistic development?
+
+你可以在口语考试完成后，请求 ChatGPT 给出你需要加强的方面的反馈。
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/a336d6dd-7a6d-424a-b1d0-7ebf50f26ae8)
+
+#### 写作
+
+这里我们可以让 ChatGPT 根据你的目标分数，直接生成对应的写作示例。
+
+> Please write a band 8 IELTS. Task 2 essay for this question:
+
+Some people think the government should pay for health care and education, but others believe it is not the government's responsibility. Discuss both views and give your opinion.
+
+> Band 8 IELTS Task 2 Essay:
+>
+> In contemporary society, the provision of health care and education has become a crucial issue. While some individuals argue that it is the government's responsibility to finance these services, others contend that such matters should be left to individuals and the private sector. This essay will discuss both perspectives before presenting my own viewpoint.
+>
+> On one hand, proponents of government-funded health care and education emphasize the social benefits and equality that can be achieved through state intervention. They argue that access to quality health care and education should not be dependent on an individual's financial means. By shouldering the responsibility for these services, the government can ensure that even the most vulnerable members of society have access to essential resources. Additionally, government funding can help bridge the socioeconomic gap and provide equal opportunities for all citizens, thereby promoting a more equitable society.
+>
+> On the other hand, there are those who believe that health care and education should primarily be the responsibility of individuals and the private sector. They argue that government intervention often leads to inefficiencies, excessive bureaucracy, and a lack of innovation. They contend that market competition and individual choice can drive improvements in these sectors, as individuals are more likely to seek out high-quality services when they have the freedom to make their own decisions. Moreover, they argue that allocating resources to health care and education through taxation places an undue burden on taxpayers and hinders economic growth.
+>
+> In my opinion, while there are valid arguments on both sides, I believe that the government should play a significant role in funding health care and education. It is undeniable that these sectors are essential for the overall well-being and development of a nation. By providing financial support, the government can ensure that these services are accessible to all, irrespective of their financial circumstances. Moreover, government involvement can help establish and enforce quality standards, regulate costs, and ensure that no one is left behind.
+>
+> However, it is important to acknowledge the potential drawbacks of government intervention. Excessive bureaucracy and mismanagement can hamper the efficient delivery of services. Therefore, it is crucial for the government to strike a balance between oversight and fostering innovation and competition within these sectors.
+>
+> In conclusion, the question of whether the government should pay for health care and education is a complex one. While arguments can be made for individual responsibility and private sector involvement, the benefits of government funding, including equal access and societal well-being, outweigh the potential drawbacks. Thus, I believe that the government should shoulder the responsibility of financing health care and education, while also ensuring efficient management and fostering innovation within these sectors.
+
+这篇作文在语言表达和结构方面展示了较高的水平，符合雅思 Task 2 的要求。语言运用准确，论证有力且条理清晰。作者能够准确理解题目要求，并通过明确的观点表达和合理的论证展示了自己的观点。
+
+#### 写作批改
+
+我们可以将自己的写作提交给 ChatGPT 进行批改，以此来提高我们的学习成果。ChatGPT 会以官方四个维度的评分标准来提供建议，并生成修改后的作文，这样我们就能快速定位自己的不足了。
+
+> I would like you to act as an English teacher for IELTS writing corrections and give me feedback on my writing samples, including suggestions for improvement and correction of any errors.
+
+The IELTS writing is marked on four dimensions:
+
+1. Task Response
+2. Coherence and cohesion
+3. lexical resource
+4. grammatical range and accuracy
+
+My essay was as follows:
+
+> The Importance of Friendship
+>
+> Friendship is a beautiful bond that brings joy, support, and happiness into our lives. It is a relationship that we develop with people who understand us, stand by us, and share our joys and sorrows. Friendships play a significant role in our emotional well-being and personal growth.
+>
+> 1. Definition of Friendship:
+>    Friendship is the mutual affection and trust between individuals. It is built on qualities like trust, honesty, empathy, and understanding. True friends are those who accept us for who we are and support us in good times and bad.
+> 2. Support and Encouragement:
+>    One of the key aspects of friendship is the support and encouragement we receive from our friends. They provide a shoulder to lean on, lend a listening ear, and offer guidance and advice when we face challenges or difficult decisions. Friends motivate us to be our best selves and believe in our abilities.
+> 3. Sharing Experiences:
+>    Friends are our companions on the journey of life. We create wonderful memories by sharing experiences with them. Whether it's going on adventures, celebrating special occasions, or simply spending time together, these shared moments strengthen the bond of friendship and create lasting connections.
+> 4. Emotional Well-being:
+>    Having friends can significantly impact our emotional well-being. During tough times, friends provide comfort, empathy, and understanding. They help us overcome loneliness and provide a sense of belonging. Sharing our joys and sorrows with friends can lighten our hearts and bring happiness into our lives.
+> 5. Personal Growth:
+>    Friendship also plays a vital role in our personal growth. Through interactions with friends, we learn about different perspectives, cultures, and experiences. They inspire us to explore new interests, develop our talents, and strive for self-improvement. Friends challenge us to become better individuals and support us in achieving our goals.
+>
+> Friendship is a valuable treasure that brings love, support, and happiness to our lives. It is a relationship built on trust, understanding, and mutual respect. True friends are there for us in both good and bad times, providing support, encouragement, and a sense of belonging. Let us cherish and nurture our friendships, for they enrich our lives and make us better individuals.
+
+> Overall, your essay on the importance of friendship is well-structured and provides a good understanding of the topic. Here is a breakdown of the feedback based on the four dimensions used to mark IELTS writing:
+>
+> 1. Task Response:
+>    Your essay effectively addresses the task prompt by discussing the importance of friendship, defining friendship, and elaborating on its various aspects, such as support, shared experiences, emotional well-being, and personal growth. You stay focused on the topic throughout the essay.
+> 2. Coherence and Cohesion:
+>    Your essay demonstrates good coherence and cohesion. The ideas are logically organized, with each paragraph focusing on a specific aspect of friendship. Additionally, you use transitional words and phrases (e.g., "One of the key aspects," "Having friends can significantly impact") to connect your ideas and create a smooth flow.
+> 3. Lexical Resource:
+>    Your use of vocabulary is generally appropriate and helps convey your ideas effectively. However, to enhance the lexical resource, you can consider incorporating a wider range of vocabulary and idiomatic expressions. This can make your essay more engaging and demonstrate a higher level of language proficiency.
+> 4. Grammatical Range and Accuracy:
+>    Your essay shows a good command of grammatical structures and sentence formation. There are no major grammatical errors that impede understanding. However, you can further improve grammatical range by using more complex sentence structures, varied tenses, and sentence connectors to express relationships between ideas.
+>
+> Overall, your essay is well-written, and you effectively convey the importance of friendship by providing relevant examples and explanations. To improve your writing, focus on expanding your vocabulary, incorporating more complex sentence structures, and ensuring grammatical accuracy. Keep practicing and reviewing sample essays to further enhance your skills. Good luck with your IELTS preparation!
