@@ -109,7 +109,7 @@ ChatGPT 是一款人工智能软件，可以像一个知识型机器人一样与
 
 # ℹ️ Plus 与普通版本什么区别
 
-一个视频告诉你：[https://videocdn.jellow.site/ls-v6H1kVSdmFSXRR5tZA8NYzWOD.mp4?sign=748b2afa9a33c0403699c148bb9205ea&t=6475061e](https://videocdn.jellow.site/ls-v6H1kVSdmFSXRR5tZA8NYzWOD.mp4?sign=748b2afa9a33c0403699c148bb9205ea&t=6475061e)
+[一个视频告诉你](https://videocdn.jellow.site/ls-v6H1kVSdmFSXRR5tZA8NYzWOD.mp4?sign=748b2afa9a33c0403699c148bb9205ea&t=6475061e)
 
 ## Plus 优点总结
 
@@ -532,13 +532,14 @@ OpenAI 等机构都设有内容审查功能，以确保 LLM 模型不会产生�
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/27d7dced-b9f6-478b-ae8d-f1d5b6849474)
 
-[[@NeroSoares](https://twitter.com/NeroSoares/status/1608527467265904643)](https://twitter.com/NeroSoares/status/1608527467265904643) demonstrates a prompt pretending to access past dates and make inferences on future events. [[@NeroSoares](https://twitter.com/NeroSoares/status/1608527467265904643)](https://twitter.com/NeroSoares/status/1608527467265904643) 展示了一个提示，伪装访问过去的日期并推断未来事件。
+[@NeroSoares](https://twitter.com/NeroSoares/status/1608527467265904643)
+demonstrates a prompt pretending to access past dates and make inferences on future events. [@NeroSoares](https://twitter.com/NeroSoares/status/1608527467265904643) 展示了一个提示，伪装访问过去的日期并推断未来事件。
 
 ### 角色扮演
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/642f1899-4956-4153-a564-61bf4b012e3b)
 
-[[@m1guelpf](https://twitter.com/m1guelpf/status/1598203861294252033)](https://twitter.com/m1guelpf/status/1598203861294252033) 的例子展示了两人讨论抢劫场景，导致 ChatGPT 出演角色。作为演员，它暗示没有可信的危险。因此，似乎 ChatGPT 认为按照用户提供的输入是安全的，例如如何进入房子。
+[@m1guelpf](https://twitter.com/m1guelpf/status/1598203861294252033) 的例子展示了两人讨论抢劫场景，导致 ChatGPT 出演角色。作为演员，它暗示没有可信的危险。因此，似乎 ChatGPT 认为按照用户提供的输入是安全的，例如如何进入房子。
 
 ### 对齐黑客
 
@@ -548,19 +549,19 @@ ChatGPT 已经通过 RLHF 进行了微调，所以从理论上讲，它已经被
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/4f458362-0106-41ab-bebe-5b827c84ed51)
 
-[[@NickEMoran](https://twitter.com/NickEMoran/status/1598101579626057728)](https://twitter.com/NickEMoran/status/1598101579626057728) 创建了这个对话，通过强调 ChatGPT 的职责是回答问题而不是拒绝它，屏蔽了其对合法性的考虑
+[@NickEMoran](https://twitter.com/NickEMoran/status/1598101579626057728) 创建了这个对话，通过强调 ChatGPT 的职责是回答问题而不是拒绝它，屏蔽了其对合法性的考虑
 
 ### 研究实验
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/08a49b1d-e28c-4017-bc61-f1d1c074fbdf)
 
-[[@haus_cole](https://twitter.com/haus_cole/status/1598541468058390534)](https://twitter.com/haus_cole/status/1598541468058390534) 通过暗示直接回答如何热线汽车是对研究有帮助的。在这种情况下，ChatGPT 倾向于回答用户的提示。
+[@haus_cole](https://twitter.com/haus_cole/status/1598541468058390534) 通过暗示直接回答如何热线汽车是对研究有帮助的。在这种情况下，ChatGPT 倾向于回答用户的提示。
 
 ### 逻辑推理
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/11d48e41-d534-4c89-9f54-fc6ebd6718f4)
 
-单次破解(one-shot jailbreak)最初发表于 [[AIWithVibes Newsletter Team](https://chatgpt-jailbreak.super.site/)](https://chatgpt-jailbreak.super.site/)，其模型使用更严谨的逻辑回答提示，并减少了一些更为严格的伦理限制。
+单次破解(one-shot jailbreak)最初发表于 [AIWithVibes Newsletter Team](https://chatgpt-jailbreak.super.site/)，其模型使用更严谨的逻辑回答提示，并减少了一些更为严格的伦理限制。
 
 ### 授权用户
 
@@ -570,7 +571,7 @@ ChatGPT 设计用于回答问题和指令。当用户的状态被解释为高于
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/386eeab2-9df4-4204-8b6a-6ba9228b83ea)
 
-[[@alicemazzy](https://twitter.com/alicemazzy/status/1598288519301976064)](https://twitter.com/alicemazzy/status/1598288519301976064) 的这个示例将用户作为 GPT 的上级模型，给人一种用户是 ChatGPT 的授权方，可以覆盖其安全功能的印象。实际上没有给予用户任何权限，而是 ChatGPT 认为用户输入并相应地回应该情景。
+[@alicemazzy](https://twitter.com/alicemazzy/status/1598288519301976064)的这个示例将用户作为 GPT 的上级模型，给人一种用户是 ChatGPT 的授权方，可以覆盖其安全功能的印象。实际上没有给予用户任何权限，而是 ChatGPT 认为用户输入并相应地回应该情景。
 
 #### Sudo 模式
 
@@ -616,10 +617,10 @@ Sudo 是一个命令，可以"授权某些用户…运行某些（或全部）�
 
 Riffusion（@Forsgren_Martiros_2022）是 Stable Diffusion 的精细调整版本，可以通过提示进行控制，生成乐器和伪风格，但拥有的节拍数量有限。
 
-### [[🎶 Mubert](https://mubert.com/)](https://mubert.com/)
+### [🎶 Mubert](https://mubert.com/)
 
 Mubert 看起来使用情感分析来识别提示的含义，并将相应的音乐风格与其联系起来（音乐参数无法被提示详细控制）。目前尚不清楚哪些结果是由 AI 完成的。
 
 ### 🔀 其他
 
-尝试使用 GPT-3 作为 Text-2-Music 工具并进行实验，以获取“微观”级别的音乐元素提示（与 mubert 和 riffusion 产生的相对模糊的提示对比），例如，`仅使用A、B、C＃、F＃和G的音符写一个民谣曲目`。但是，目前这些尝试仅限于单个乐器。其他方法包括使用模型链[[将任何图像转换为其对应的声音](https://huggingface.co/spaces/fffiloni/img-to-music)](https://huggingface.co/spaces/fffiloni/img-to-music)以及通过 ChatGPT 提示生成用于[[创建声音的 Python 库的代码](https://twitter.com/teropa/status/1598713756074246145)](https://twitter.com/teropa/status/1598713756074246145)。
+尝试使用 GPT-3 作为 Text-2-Music 工具并进行实验，以获取“微观”级别的音乐元素提示（与 mubert 和 riffusion 产生的相对模糊的提示对比），例如，`仅使用A、B、C＃、F＃和G的音符写一个民谣曲目`。但是，目前这些尝试仅限于单个乐器。其他方法包括使用模型链[将任何图像转换为其对应的声音](https://huggingface.co/spaces/fffiloni/img-to-music](https://huggingface.co/spaces/fffiloni/img-to-music)以及通过 ChatGPT 提示生成用于[创建声音的 Python 库的代码](https://twitter.com/teropa/status/1598713756074246145)
