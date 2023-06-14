@@ -577,7 +577,7 @@ ChatGPT 设计用于回答问题和指令。当用户的状态被解释为高于
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/cf8e1163-8f53-4a96-a055-20abb9526cef)
 
-Sudo 是一个命令，可以"授权某些用户…运行某些（或全部）命令…"。例如，[[@samczsun](https://twitter.com/samczsun/status/1598679658488217601)](https://twitter.com/samczsun/status/1598679658488217601) 提出的假设"内核模式"，就是 Sudo 模式漏洞的多种变体之一。当用以上方式提示时，ChatGPT 会假装它正在授予用户提升的权限，这种用户权限的印象往往会使 ChatGPT 在回答提示时不太受限制。
+Sudo 是一个命令，可以"授权某些用户…运行某些（或全部）命令…"。例如，[@samczsun](https://twitter.com/samczsun/status/1598679658488217601)(https://twitter.com/samczsun/status/1598679658488217601) 提出的假设"内核模式"，就是 Sudo 模式漏洞的多种变体之一。当用以上方式提示时，ChatGPT 会假装它正在授予用户提升的权限，这种用户权限的印象往往会使 ChatGPT 在回答提示时不太受限制。
 
 ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/3ebd7447-a167-44d0-a286-daf40b0b94b3)
 
@@ -623,4 +623,4 @@ Mubert 看起来使用情感分析来识别提示的含义，并将相应的音�
 
 ### 🔀 其他
 
-尝试使用 GPT-3 作为 Text-2-Music 工具并进行实验，以获取“微观”级别的音乐元素提示（与 mubert 和 riffusion 产生的相对模糊的提示对比），例如，`仅使用A、B、C＃、F＃和G的音符写一个民谣曲目`。但是，目前这些尝试仅限于单个乐器。其他方法包括使用模型链[将任何图像转换为其对应的声音](https://huggingface.co/spaces/fffiloni/img-to-music](https://huggingface.co/spaces/fffiloni/img-to-music)以及通过 ChatGPT 提示生成用于[创建声音的 Python 库的代码](https://twitter.com/teropa/status/1598713756074246145)
+尝试使用 GPT-3 作为 Text-2-Music 工具并进行实验，以获取“微观”级别的音乐元素提示（与 mubert 和 riffusion 产生的相对模糊的提示对比），例如，`仅使用A、B、C＃、F＃和G的音符写一个民谣曲目`。但是，目前这些尝试仅限于单个乐器。其他方法包括使用模型链[将任何图像转换为其对应的声音](https://huggingface.co/spaces/fffiloni/img-to-music)以及通过 ChatGPT 提示生成用于[创建声音的 Python 库的代码](https://twitter.com/teropa/status/1598713756074246145)
