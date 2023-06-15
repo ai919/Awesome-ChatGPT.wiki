@@ -1738,15 +1738,21 @@ Jason Wei 等作者对思维链的定义是<strong>一系列的中间推理步�
 
 这里我们打算通过 ChatGPT 回复常识性问题；“How many wings does a penguin have?”
 
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/69e95120-87e2-40c0-9845-f90a0a6ab479)
 
 ChatGPT 认为企鹅是没有翅膀的。
 
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/18d0510a-a0c8-4ba4-aaec-bccf98d1b4a6)
 
 接着我们让 ChatGPT 生成一些跟企鹅有关的知识：
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/4784ee22-bc28-4e57-aa2b-3261a449f7e9)
 
 ### 知识注入
 
 这时候我们通过外部知识的注入，重新向 ChatGPT 提问：
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/cac7416e-1181-47c7-a60a-cb4e3b736974)
 
 这次企鹅终于要回了它的两只翅膀 😂
 
@@ -1888,6 +1894,8 @@ PAL Models（Program-Aided Language Models）是一种高级的自然语言处�
 3. 可定制：OpenAI Playground 提供了许多可定制的选项和参数，可以让你根据具体需求，调整模型和参数，以达到最好的效果。
 
 但需要注意，OpenAI Playground 在使用时会消耗你的 OpenAI API Credit，因此需要注意 Credit 的使用情况，以免超出限制。另外，由于 OpenAI API 是一项收费服务，使用 OpenAI Playground 也需要支付一定的费用。因此，在使用 OpenAI Playground 时，我们需要了解和掌握相关的费用和限制，以便更好地规划和管理我们的开发和测试任务。
+
+![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/43931405-40af-436f-a3f9-d2dd1d9fc370)
 
 Mode： 最近更新了第四种 Chat 模式，一般使用 Complete 就好，当然你可以用其他模式，其他模式能通过 GUI 的方式辅助你撰写 prompt。
 
