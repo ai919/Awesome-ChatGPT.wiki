@@ -68,4 +68,4 @@ Free ChatGPT Site List，一个专门收集分享 ChatGPT 镜像站点的网站�
 [theb.ai](https://chatbot.theb.ai/#/chat/1002) | 网页 | 免费 | 不支持API | 🪜 | 0 | 5
 [forefront](https://chat.forefront.ai/) | 网页 | 免费 | 不支持API | 🪜 | 0 | 5
 [ora 自建角色](https://ora.ai/) | 网页 | 免费 | 不支持API | 🪜 | 0 | 4
-[vercel.ai 多模态 | https://play.vercel.ai/) | 网页 | 免费 | 不支持API | 🪜 | 0 | 4
+[vercel.ai 多模态](https://play.vercel.ai/) | 网页 | 免费 | 不支持API | 🪜 | 0 | 4
