@@ -2048,3 +2048,52 @@ Show probabilities: 这个选项可以让你查看模型生成每个单词的概
 - 500 条对作家有帮助的 Prompts
 
   - [https://www.linkedin.com/pulse/chatgpt-500-prompts-make-you-top-1-copywriter-alexis-khvatov](https://www.linkedin.com/pulse/chatgpt-500-prompts-make-you-top-1-copywriter-alexis-khvatov)-
+
+
+## 应用与站点
+
+名称 | 地址 | 标签 | 语言 | 说明 | 推荐度 | 截图
+-- | -- | -- | -- | -- | -- | --
+PromptVibes：拥有大量chatGPT提示 | https://www.promptvibes.com/ | 综合,订阅 | 英文 |   | 3 | image.png
+Datafit.ai | https://datafit.ai/ | 综合,插件,排行 | 英文 |   | 5 | image.png
+Learning Prompt | https://learningprompt.wiki/ | 综合,教程 | 中文 |   | 5 | image.png
+ChatGPT 个人使用场景分享 | https://hubeiqiao.notion.site/ChatGPT-c13f60d4adc14eb0ae73a58dca3a54af | 教程 | 中文 |   | 4 | image.png
+Flowgpt：与Chatgpt融合度非常高的Prompt应用 | https://flowgpt.com/ | 综合,社区 | 英文,中文 |   | 5 | image.png
+OpenAI platform | https://platform.openai.com/examples | 综合,官方 | 英文 | 官方应用 | 3 | 截屏2023-05-23 14.03.08.png
+dust | https://dust.tt/ | 应用 | 英文 | 设置您的提供商，探索下面的示例应用程序或创建您的第一个应用程序以开始使用。 | 3 | 截屏2023-05-23 14.08.28.png
+Everyprompt：GPT-3 的游乐场 | https://www.everyprompt.com/ | 应用 | 英文 | 这是一个探索和使用最新语言模型的地方。在这里可以构建和共享使用 GPT-3 的工具。它包括有用的功能，如文件夹、团队支持和 CI/CD。 | 3 | image.png
+dyno | https://trydyno.com/ | 应用 | 英文 | 快速开发、迭代和测试 LLM 提示 | 3 | image.png
+fresns：ChatGPT 引导语 | https://prompts.fresns.cn/ | 应用 | 中文 | 分门别类的引导语大全 | 5 | 截屏2023-05-30 01.28.56.png
+openprompt | https://openprompt.co/ | 应用 | 英文 | 各种提示，直接使用进行聊天，创建自己的提示 | 4 | 截屏2023-05-30 01.45.09.png
+explainthis：ChatGPT 指令大全 | https://www.explainthis.io/zh-hans/chatgpt | 应用,综合 | 中文 | 本站提供数百个精炼过的指令语句 (提示词)，让你充分发挥 ChatGPT 的强大功能 | 4 | 截屏2023-05-30 01.53.25.png
+candobear：1001个GPT实例 | https://gpt.candobear.com/prompt | 综合 | 中文 | Prompt 大全：1001个GPT实例，启发你的GPT之旅写一份用于评奖的研究总结报告 | 3 | image.png
+ChatGPT cheatsheet | https://quickref.me/chatgpt | 教程,综合 | 英文 |   | 3 | 截屏2023-05-30 03.50.15.png
+ChatGPT Shortcut | https://www.aishort.top/ | 综合,排行 | 中文,英文 | ChatGPT Shortcut 提供了快捷指令表，可以快速筛选和搜索适用于不同场景的提示词，帮助用户简化使用流程。 | 4 | image.png
+提示语自动生成 ChatGPT Prompt Generator | https://huggingface.co/spaces/merve/ChatGPT-prompt-generator | 应用 | 中文,英文 | 如果感觉自己写的 prompt 不够好， 可以让模型帮你写，然后再输入 ChatGPT . | 5 | image.png
+aigenprompt：生成AI绘图灵感 | https://www.aigenprompt.com/zh-CN | 应用 | 中文 | 输入简单的词，这个工具会帮你优化成适合生成带有艺术感画面的一连串prompt，可以在大部分绘画工具使用。 | 3 | image.png
+jailbreakchat：越狱聊天示例 | https://www.jailbreakchat.com/ | 应用 | 英文 | 从越狱到提示工程再到提示新闻。8,000 多人在 Google、Tesla、Microsoft、a16z 等地方阅读。 | 5 | 截屏2023-05-31 20.47.25.png
+ChatGPT 智能提示 | https://chrome.google.com/webstore/detail/chatgpt-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo | 插件 | 英文 | 发现、分享、导入并使用最佳的ChatGPT提示，保存您的聊天记录到本地（前身为ChatGPT历史记录） | 3 | image.png
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+
+PromptVibes：拥有大量chatGPT提示	https://www.promptvibes.com/	综合,订阅	英文		3	image.png
+Datafit.ai	https://datafit.ai/	综合,插件,排行	英文		5	image.png
+Learning Prompt	https://learningprompt.wiki/	综合,教程	中文		5	image.png
+ChatGPT 个人使用场景分享	https://hubeiqiao.notion.site/ChatGPT-c13f60d4adc14eb0ae73a58dca3a54af	教程	中文		4	image.png
+Flowgpt：与Chatgpt融合度非常高的Prompt应用	https://flowgpt.com/	综合,社区	英文,中文		5	image.png
+OpenAI platform	https://platform.openai.com/examples	综合,官方	英文	官方应用	3	截屏2023-05-23 14.03.08.png
+dust	https://dust.tt/	应用	英文	设置您的提供商，探索下面的示例应用程序或创建您的第一个应用程序以开始使用。	3	截屏2023-05-23 14.08.28.png
+Everyprompt：GPT-3 的游乐场	https://www.everyprompt.com/	应用	英文	这是一个探索和使用最新语言模型的地方。在这里可以构建和共享使用 GPT-3 的工具。它包括有用的功能，如文件夹、团队支持和 CI/CD。	3	image.png
+dyno	https://trydyno.com/	应用	英文	快速开发、迭代和测试 LLM 提示	3	image.png
+fresns：ChatGPT 引导语	https://prompts.fresns.cn/	应用	中文	分门别类的引导语大全	5	截屏2023-05-30 01.28.56.png
+openprompt	https://openprompt.co/	应用	英文	各种提示，直接使用进行聊天，创建自己的提示	4	截屏2023-05-30 01.45.09.png
+explainthis：ChatGPT 指令大全	https://www.explainthis.io/zh-hans/chatgpt	应用,综合	中文	本站提供数百个精炼过的指令语句 (提示词)，让你充分发挥 ChatGPT 的强大功能	4	截屏2023-05-30 01.53.25.png
+candobear：1001个GPT实例	https://gpt.candobear.com/prompt	综合	中文	Prompt 大全：1001个GPT实例，启发你的GPT之旅[写一份用于评奖的研究总结报告](https://gpt.candobear.com/prompt/prompt-1001gptgpt/%E5%86%99%E4%B8%80%E4%BB%BD%E7%94%A8%E4%BA%8E%E8%AF%84%E5%A5%96%E7%9A%84%E7%A0%94%E7%A9%B6%E6%80%BB%E7%BB%93%E6%8A%A5%E5%91%8A)	3	image.png
+ChatGPT cheatsheet	https://quickref.me/chatgpt	教程,综合	英文		3	截屏2023-05-30 03.50.15.png
+ChatGPT Shortcut	https://www.aishort.top/	综合,排行	中文,英文	ChatGPT Shortcut 提供了快捷指令表，可以快速筛选和搜索适用于不同场景的提示词，帮助用户简化使用流程。	4	image.png
+提示语自动生成 ChatGPT Prompt Generator	https://huggingface.co/spaces/merve/ChatGPT-prompt-generator	应用	中文,英文	如果感觉自己写的 prompt 不够好， 可以让模型帮你写，然后再输入 ChatGPT .	5	image.png
+aigenprompt：生成AI绘图灵感	https://www.aigenprompt.com/zh-CN	应用	中文	输入简单的词，这个工具会帮你优化成适合生成带有艺术感画面的一连串prompt，可以在大部分绘画工具使用。	3	image.png
+jailbreakchat：越狱聊天示例	https://www.jailbreakchat.com/	应用	英文	从越狱到提示工程再到提示新闻。8,000 多人在 Google、Tesla、Microsoft、a16z 等地方阅读。	5	截屏2023-05-31 20.47.25.png
+ChatGPT 智能提示	https://chrome.google.com/webstore/detail/chatgpt-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo	插件	英文	发现、分享、导入并使用最佳的ChatGPT提示，保存您的聊天记录到本地（前身为ChatGPT历史记录）	3	image.png
