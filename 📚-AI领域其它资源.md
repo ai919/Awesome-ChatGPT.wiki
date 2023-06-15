@@ -1,7 +1,5 @@
 # 文章汇总
 
-
-
 标题 | 地址 | 分类 | 类型 | 标签
 -- | -- | -- | -- | --
 GPT-4震撼发布：多模态大模型，直接升级ChatGPT、必应，开放API，游戏终结了？ | https://mp.weixin.qq.com/s/kA7FBZsT6SIvwIkRwFS-xw | 洞察 | 图文 | GPT-4,OpenAI,大模型
@@ -87,3 +85,123 @@ Meta发布“分割一切”AI模型，CV或迎来GPT-3时刻: SAM | https://git
 王慧文 收购国产AI框架OneFlow, 基建中国版ChatGPT | https://mp.weixin.qq.com/s/KESP2TAHhTkM5z1IhfoyvQ | 快讯 | 图文 | 人物
 王小川 搜狗前CEO王小川官宣大模型创业 | https://mp.weixin.qq.com/s/3it0yuEf5yU6YifInWfvqQ | 快讯 | 图文 | 人物
   |   |   |   |  
+
+# <strong>公司分析与风险投资分析</strong>
+
+## <strong>OpenAI 投资者</strong>
+
+- Pre Seed 轮：Y Combinator（创业孵化器）
+- 种子轮：Reid Hoffman Foundation（莱德·霍夫曼基金会）
+- 种子轮：Khosla Ventures（卡斯拉风投）
+- 企业轮：Microsoft（微软）
+- 二级市场：Tiger Global Management（老虎环球管理）
+- 二级市场：Andreessen Horowitz（安德森·霍洛维茨）
+- 二级市场：Sequoia Capital（红杉资本）
+- 二级市场：Bedrock Capital（基石资本）
+- 二级市场：Matthew Brown Companies（马修·布朗公司）
+- 企业轮：Microsoft（微软）。
+
+## <strong>OpenAI 投资的公司</strong>
+
+- [edgedb](https://www.edgedb.com/) - EdgeDB 是一个开源数据库，旨在作为 SQL 和关系范式的精神继承者。它旨在解决一些使现有数据库不必要地繁重使用的硬设计问题。
+- [Descript](https://www.descript.com/) - Descript 是一个协作式音频和视频编辑器，可将音频转录到文本文件中进行编辑。
+- [Ambience Healthcare](https://www.ambiencehealthcare.com/) - Ambience AutoScribe 是一款全自动的人工智能医疗抄写员，它能实时捕捉医疗机构与患者对话的细微差别，并将其纳入 EMR 工作流程。
+- [Harvey](https://www.harvey.ai/) - Harvey 是一个智能工具，能让法律工作中研究、起草、分析和沟通等繁琐的工作变得更轻松、更高效。
+- [Mem](https://get.mem.ai/) - Mem 正在构建世界上第一个自组织工作空间，Mem 通过消除组织和访问信息的单调乏味和苦差事来提高知识工作者的工作效率。
+- [Speak](https://www.speak.com/) - Speak 是一款帮助学习新语言的工作，主要是非英语国家学习英语。
+
+## <strong>OpenAI 支持的公司</strong>
+
+- [Virtuzone](https://launchpad.vz.ae/) - 阿联酋领先的公司成立专家和屡获殊荣的企业服务提供商，推出 SWYFT 计划，这是一个由 OpenAI 的 ChatGPT 支持的自动商业计划生成器，允许用户在 10 分钟内生成一个完整的商业计划。
+- [https://openai.com/product/gpt-4](https://openai.com/product/gpt-4) 我们和一些正在使用 GPT-4 构建创新产品的组织合作。
+
+## <strong>OpenAI 生态与产品矩阵</strong>
+
+- 文本
+
+  - ChatGPT - 一个名为 ChatGPT 的模型，它以对话的方式进行交互。对话格式使 ChatGPT 能够回答后续问题、承认错误、质疑不正确的前提并拒绝不适当的请求。
+  - GPT - GPT 模型能够执行自然语言处理任务，比如文本生成、摘要和分析。GPT 系列进化过程：GPT-1、GPT-2、GPT-3、Codex、InstructGPT、Code-davinci-002、Text-davinci-002、Text-davinci-003。
+  - Embedding model - 新的模型取代了文本搜索、文本相似性和代码搜索的五个独立模型，并且在大多数任务上优于我们以前最强大的模型 Davinci，同时价格降低了 99.8%。
+- 图像
+
+  - DALL·E - 是一个人工智能系统，它可以通过自然语言的描述来创造逼真的图像和艺术。
+  - CLIP - 连接文本和图像。一个叫做 CLIP 的神经网络，它可以有效地从自然语言监控中学习视觉概念。CLIP 可以应用于任何可视化分类基准，只需提供要识别的可视化类别的名称，类似于 GPT-2 和 GPT-3 的“0-shot”功能。
+  - [Point-E](https://github.com/openai/point-e) - 一个从复杂提示词生成 3D 点云的系统。
+- 音频
+
+  - Whisper - Whisper 是一种通用的语音识别模型，可以转录、识别和翻译多种语言。
+  - Jukebox - 一个神经网络，生成音乐作为原始音频在各种流派和艺术家的风格。
+  - MuseNet - 这是一个深度神经网络，可以用 10 种不同的乐器生成 4 分钟的音乐作品。
+
+## <strong>竞品：对话式机器人</strong>
+
+- [OpenChatKit](https://github.com/togethercomputer/OpenChatKit) - 一个类 ChatGPT 开源工具包，基于 EleutherAI 的 GPT-NeoX-20B，内含一个 20B 参数量的大模型，而且该模型在 4300 万条指令上进行了微调。
+- [Jasper Chat](https://www.jasper.ai/chat) - Jasper AI 生态中的一项功能，与 ChatGPT 不同的是，它是付费服务。
+- [Character ai](https://beta.character.ai/) - 和 ChatGPT 不一样的是，它对聊天的对象（也就是机器人）有很多细分领域。所有人都来参与创建，而不是完全自行创建并训练模型！
+- [Bard](https://blog.google/technology/ai/bard-google-ai-search-updates/) - 谷歌推出的对话机器人。Bard 构建于 LaMDA 模型的基础上，相较于 ChatGPT，Bard 可以检索网页，从而能够回答有关最近发生事件的问题。
+- [YouChat](https://you.com/search?q=who+are+you&tbm=youchat&cfr=chat) - 由 You.com 推出的聊天机器人，是一款基于 GPT-3 的可用于编写电子邮件和其他文档的文本生成器。相较于 ChatGPT，YouChat 的回复中会带有引用，进而可以帮助用户追踪每条信息的来源。
+- [Perplexity AI](https://www.perplexity.ai/) - 核心是将大规模语言模型和搜索引擎结合来进行问答，通过连续对话的形式提供用户需要的答案。相较于 ChatGPT，Perplexity AI 能够提供信息的来源，但其答案的流畅度和完整度相较于 ChatGPT 略显逊色。
+- [MOSS](https://moss.fastnlp.top/) -可执行对话生成、编程、事实问答等一系列任务。
+- [ChatGLM](https://chatglm.cn/blog?continueFlag=af5320e8f778b996afe7697670864685) 这是一个初具问答和对话功能的千亿中英语言模型， 并针对中文进行了优化。
+- 中国企业正在研发的对话机器人
+
+  - [文心一言](https://yiyan.baidu.com/welcome)：文心一言 (英文名:ERNIE Bot) 是百度基于文心大模型技术推出的生成式对话产品。
+  - 科大讯飞学习机：科大讯飞表示，其生成式预训练大模型技术将率先落地于 AI 学习机产品。
+  - 京东 ChatJD：2023 年 2 月 10 日，京东宣布将推出产业版 ChatGPT: ChatJD。
+  - 腾讯的混元助手：致力于开发腾讯对话式通用人工智能系统。
+  - [澜舟认知智能平台](https://langboat.com/technology/mengzi) 基于孟子预训练技术，解锁文图生成、文学辅助创作、营销文案写作、论文助写等全方位 AIGC 能力。
+
+## <strong>竞品：大语言模型</strong>
+
+- [LaMDA](https://blog.google/technology/ai/lamda/): <strong>对话应用的语言模型</strong>是一个由谷歌开发的对话大型语言模型系列。LaMDA 使用的是一个仅有解码器的变换器语言模型。
+- [LLaMA](https://github.com/facebookresearch/llama): 由 Meta AI 开发，一个基础性的，650 亿参数的大型语言模型。旨在帮助研究人员推进他们在人工智能子领域的工作。
+- [Gopher](https://arxiv.org/abs/2112.11446) - 由 DeepMind 提供的 2800 亿参数的变换器语言模型，名为 Gopher，是一个基于自回归变换器的密集型 LLM。
+- [GLM](https://github.com/THUDM/GLM-130B) - GLM 是清华大学开发的通用语言模型。GLM-130B 是 GLM 的开源双语（英文&中文）版本，拥有 1300 亿个参数，为拥有单个 A100 或 V100 服务器的用户设计。
+- [GPT-NeoXT-Chat-Base-20B](https://huggingface.co/togethercomputer/GPT-NeoXT-Chat-Base-20B) 一个可以进行聊天和图片生成的开源语言模型。
+- [BLOOM](https://huggingface.co/bigscience/bloom) - BLOOM 是 BigScience 的一个自回归大型语言模型（LLM），经过训练，可以利用工业规模的计算资源，从大量的文本数据中延续提示的文本。
+- OPT - 利用元人工智能技术，在开放式预训变压器语言模型中提出了 OPT 模型。OPT 是一系列开源的大型因果语言模型，其性能与 GPT3 相似。
+
+# <strong>学术分析</strong>
+
+## <strong>关键术语对照表</strong>
+
+- 大型语言模型 Large language model
+- 指令微调 Instruction fine-tuning
+- 上下文学习 In-context learning
+- 零样本学习 Zero-shot learning
+- 少样本学习 Few-shot learning
+- 提示词工程 Prompt engineering
+- 思维链 Chain-of thought (COT)
+- 强化学习 Reinforcement learning
+- 基于人类反馈的强化学习 Reinforcement Learning from Human Feedback (RLHF)
+
+## <strong>ChatGPT 的技术原理</strong>
+
+- 2014 [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473) - 这篇论文在 RNN 中引入了注意力机制，提升 RNN 的长序列建模能力。这使得 RNN 能够更准确地翻译更长的句子。
+- 2017 [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - 这篇论文介绍了原始的 Transformer 的结构，是 Transformer 系列的基础。
+- 2018 [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) - 这篇论文开启了 NLP 领域的预训练时代。BERT 横空出世。
+- 2018 [Improving language understanding by generative pre-training](https://openai.com/research/language-unsupervised) - 这篇论文介绍了另一个流行的预训练模型，也就是被后人所熟知的 GPT-1。
+- 2019 [Language models are unsupervised multitask learners](https://www.semanticscholar.org/paper/Language-Models-are-Unsupervised-Multitask-Learners-Radford-Wu/9405cc0d6169988371b2755e573cc28650d14dfe) - 这篇论文引入了 GPT-2。
+- 2020 [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) - 这篇论文引入了 GPT-3。
+- 2022 [Training lanquage models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) - 这篇论文提出了一种 RLHF 的方式，使用监督学习对模型进行微调。这篇论文也被称为阐述 ChatGPT 思想内核的论文。可以推测，ChatGPT 是 InstructGPT 的扩展版本，它实现了在更大的数据集上的微调。
+- 2023 [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774) GPT-4，一个大规模多模态模型，可以接受图像和文本输入，并产生文本输出。
+- awesome-chatgpt-papers [https://www.aliyundrive.com/s/RenfDZjta8T](https://www.aliyundrive.com/s/RenfDZjta8T) 提取码: 5y6m
+
+## <strong>Prompt engineering 的最近进展</strong>
+
+- 2021 [Generated Knowledge Prompting for Commonsense Reasoning](https://arxiv.org/abs/2110.08387)
+- 2021 [Multitask Prompted Training Enables Zero-Shot Task Generalization](https://arxiv.org/abs/2110.08207)
+- 2021 [Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://arxiv.org/abs/2107.13586)
+- 2021 [Prompt Programming for Large Language Models: Beyond the Few-Shot Paradigm](https://arxiv.org/abs/2102.07350)
+- 2022 [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)
+- 2022 [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)
+
+## <strong>LLMs 的最新进展</strong>
+
+- 2023 <u>Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models</u>
+
+## <strong>社会影响</strong>
+
+- 2023 [GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models](https://arxiv.org/abs/2303.10130) 研究表明，大约 80% 的美国劳动力可能有至少 10% 的工作任务受到 GPT 引入的影响，而约 19% 的工作者可能有至少 50% 的任务受到影响。影响涵盖了所有工资水平，高收入工作可能面临更大的风险。
+
+[1](https://github.com/OpenMindClub/awesome-chatgpt/blob/main/README.zh-cn.md)
