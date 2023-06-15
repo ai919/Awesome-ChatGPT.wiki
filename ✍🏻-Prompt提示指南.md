@@ -2073,7 +2073,13 @@ Show probabilities: 这个选项可以让你查看模型生成每个单词的概
 [aigenprompt：生成AI绘图灵感](https://www.aigenprompt.com/zh-CN) | 应用 | 中文 | 输入简单的词，这个工具会帮你优化成适合生成带有艺术感画面的一连串prompt，可以在大部分绘画工具使用。 | 3 | ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/e6b25a8d-d558-4655-a50e-c40b20118f9a)
 [jailbreakchat：越狱聊天示例](https://www.jailbreakchat.com) | 应用 | 英文 | 从越狱到提示工程再到提示新闻。8,000 多人在 Google、Tesla、Microsoft、a16z 等地方阅读。 | 5 | ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/4c3dcf73-08f6-426c-9850-6b27553485fd)
 [ChatGPT 智能提示](https://chrome.google.com/webstore/detail/chatgpt-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo) | 插件 | 英文 | 发现、分享、导入并使用最佳的ChatGPT提示，保存您的聊天记录到本地（前身为ChatGPT历史记录） | 3 | ![image](https://github.com/ai919/Awesome-ChatGPT/assets/49973376/eec1917e-5d5e-445e-bfba-5512aa613b0c)
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
+
+### 其它
+
+名称 | 说明 | 标签
+-- | -- | --
+[Agent.so Agent.so](https://www.agent.so/) | 多功能平台，可协助您运用AI撰写文本和代码、解决问题以及尽情娱乐等等！我们的平台由150多个独特训练模型提供支持，新AI应用商店即将发布200多个应用程序。初次注册会员可免费畅所欲言并获得100积分以在应用商店兑换商品。 | 写作,聊天,代理,免费,收费,综合
+[ID-Assist™](https://id-assist.co/) | 电子教育学习和课堂培训的“教学故事板自动化工具”可以帮助教学设计人员自动创建课程大纲、学习目标、评估和情境等元素。 | 学习,插件,Chrome,免费
+[Writers brew AI](https://writersbrew.app/) | 适用于各种应用程序和浏览器的AI助手，能够书写、提升、回答、总结、解释和翻译。此外，还内置OCR引擎，可以提取文本并生成AI文本。 | 写作,收费,插件,APP
+  |   |  
+ 
