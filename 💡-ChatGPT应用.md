@@ -40,5 +40,3 @@ Free ChatGPT Site List，一个专门收集分享 ChatGPT 镜像站点的网站�
 镜像网站列表，以及更多免费资源，持续更新。
 
 ## ⭐️⭐️[FreeChatGPTSiteList](https://github.com/xxxily/hello-ai/blob/main/home/FreeChatGPTSiteList.md)
-
-# [🚀 自己去部署一个？](https://aiplanet.feishu.cn/wiki/YZNMwXsaLiapepkZCJ3c4g1Dnrq)
