@@ -50,6 +50,7 @@ Cleanup.pictures是一个人工智图片能编辑工具 | https://cleanup.pictur
 Plask - 云端AI图像生成 | https://plask.ai/workspace | 图片 | Web,免费,付费 | 4 | 一个基于web的3D动画编辑器和动作捕捉工具，上传图像以应用姿势，AI根据上传3D建模自动生成图片内容。
 boredhumans 人脸生成 | https://boredhumans.com/faces.php | 图片 | Web,免费 | 3 | 我们的 AI 被训练来创造假人，从包含 70,000 张真人照片的数据库中学习。需要明确的是，下面的图片是不存在的人。它们不是真实的，它们是 AI 生成的。
 phind 搜索引擎 | https://www.phind.com/ | 搜索 | Web,免费 | 3 | 号称基于GPT4.0的搜索引擎
+AudioGPT：理解和生成语音、音乐、声音和说话头 | https://github.com/AIGC-Audio/AudioGPT | 音频 | Web,免费,GPT | 4 | – 背景音效 🎵 – 音频生成字幕 🎤 – 文字生成音频 🗣 – 文字生成音频并模拟声音 📢 – 根据图片生成音频 🖼🎶 – 对音频进行inpaint（局部屏蔽）🔇 – 根据音频和人脸照片合成视频 🎥🎵
   |   |   |   |   |  
 
 # 🔍 微软 New Bing
