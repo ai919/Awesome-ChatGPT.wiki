@@ -82,6 +82,11 @@ Free ChatGPT Site List，一个专门收集分享 ChatGPT 镜像站点的网站�
 [POE手机客户端](https://poe.com/) | 客户端 | Android,iOS | 5 | 中文,英文 | Poe 是一个汇集各类 AI 的工具，能体验 GPT4 / Claude 的能力，反应速度很快，充值也方便些，下载在常见应用。 | 免费,收费 | 不支持API | 🪜 | HK$1599.00/yr
 [Chatbox：支持 Windows、Mac 和 Linux](https://github.com/Bin-Huang/chatbox/blob/main/README-CN.md) | 客户端 | Win,Mac,Linux | 4 | 中文,英文,GitHub | 开源的 ChatGPT API (OpenAI API) 桌面客户端，Prompt 的调试与管理工具，支持 Windows、Mac 和 Linux | 免费 | API | 免翻
 [ChatGPT-Desktop](https://github.com/Synaptrix/ChatGPT-Desktop/blob/master/README-CN.md) | 客户端 | Win,Mac,Linux | 3 | 英文,中文,GitHub | 我们使用 tauri 构建项目，使项目包更加小巧精简，资源占用更少，同时适配多个平台。 | 免费 | API | 免翻
+[MacGPT：Mac端全局与iPhone](https://www.macgpt.com/) | 客户端 | Mac,iOS | 5 | 英文 | 使用全局功能从 Mac 上的任何位置访问 ChatGPT。只需激活屏幕中间弹出的全局文本字段，即可开始使用 ChatGPT 聊天。 | 免费 | API | 免翻
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+
+
 
 # 部署搭建
 
